@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Ahmet → Berra</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="container">
+  <svg viewBox="0 0 400 400" id="flower">
+    <defs>
+      <radialGradient id="petalGrad" cx="50%" cy="30%">
+        <stop offset="0%" stop-color="#ffb6d5"/>
+        <stop offset="100%" stop-color="#ff2f6d"/>
+      </radialGradient>
+
+      <radialGradient id="centerGrad">
+        <stop offset="0%" stop-color="#fff4b0"/>
+        <stop offset="100%" stop-color="#ffb703"/>
+      </radialGradient>
+
+      <filter id="glow">
+        <feGaussianBlur stdDeviation="8" result="blur"/>
+        <feMerge>
+          <feMergeNode in="blur"/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+    </defs>
+
+    <g id="petals" transform="translate(200 200)"></g>
+
+    <circle cx="200" cy="200" r="12"
+            fill="url(#centerGrad)" filter="url(#glow)"/>
+  </svg>
+
+  <div id="poem">
+    <p>Bu çiçek, söyleyemediklerimin açmış hâli.</p>
+    <p>Kalbimde adı geçen tek bahar: Berra.</p>
+    <p>Ne zaman susarsam, seni seviyorum aslında.</p>
+    <p>Ve bil…</p>
+    <p>Bu kalp, Ahmet’ten sana.</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
